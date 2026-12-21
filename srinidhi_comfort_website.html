@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srinidhi Comfort | Executive AC Rooms in Vijaya Bank Layout, Bengaluru</title>
+  <meta name="description" content="Srinidhi Comfort (ಶ್ರೀನಿಧಿ ಕಂಫರ್ಟ್ ಇನ್) offers clean, comfortable Executive AC Rooms on the 3rd Floor, Above GoPizza, Kodichikkanahalli Main Rd, Vijaya Bank Layout, Bilekahalli, Bengaluru." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://srinidhicomfort.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://srinidhicomfort.netlify.app/" />
+  <meta property="og:title" content="Srinidhi Comfort — Executive AC Rooms, Bengaluru" />
+  <meta property="og:description" content="3rd Floor, Above GoPizza, Kodichikkanahalli Main Rd, Vijaya Bank Layout, Bilekahalli, Bengaluru. Call 9483959693." />
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              DEFAULT: '#5c1a1b',
+              dark: '#3f1011',
+              light: '#7a2527',
+            },
+            gold: {
+              DEFAULT: '#c89b3c',
+              light: '#dfb860',
+              dark: '#a87f28',
+            },
+            cream: '#fdfaf6',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fdfaf6;
+      color: #2d2424;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    .hero-overlay {
+      background: linear-gradient(135deg, rgba(63, 16, 17, 0.92) 0%, rgba(92, 26, 27, 0.80) 60%, rgba(25, 8, 8, 0.88) 100%);
+    }
+    /* Full-Screen Lightbox Modal */
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background-color: rgba(15, 5, 5, 0.95);
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    #lightbox.open {
+      display: flex;
+      opacity: 1;
+    }
+    #lightbox img {
+      max-width: 92vw;
+      max-height: 76vh;
+      object-fit: contain;
+      border-radius: 0.75rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.75);
+    }
+  </style>
+</head>
+<body class="bg-cream text-stone-800 antialiased overflow-x-hidden">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-maroon text-white shadow-lg border-b border-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand / Logo -->
+        <a href="#home" class="flex flex-col leading-tight group">
+          <span class="text-xs sm:text-sm text-gold-light tracking-wide font-sans font-medium">ಶ್ರೀನಿಧಿ ಕಂಫರ್ಟ್ ಇನ್</span>
+          <span class="text-lg sm:text-2xl font-serif font-bold tracking-wide text-white group-hover:text-gold-light transition">
+            Srinidhi Comfort
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-7 text-sm font-medium">
+          <a href="#home" class="hover:text-gold-light transition">Home</a>
+          <a href="#rooms" class="hover:text-gold-light transition">Rooms</a>
+          <a href="#amenities" class="hover:text-gold-light transition">Amenities</a>
+          <a href="#gallery" class="hover:text-gold-light transition">Gallery</a>
+          <a href="#contact" class="hover:text-gold-light transition">Location &amp; Contact</a>
+          <a href="tel:9483959693" class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-maroon-dark font-semibold px-4 py-2 rounded-full shadow transition">
+            <i class="fa-solid fa-phone text-xs"></i>
+            <span>9483959693</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-gold-light hover:bg-maroon-light focus:outline-none">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-maroon-dark border-t border-gold/20 px-4 pt-3 pb-5 space-y-2 text-sm font-medium">
+      <a href="#home" class="mobile-link block py-2 px-3 rounded-lg hover:bg-maroon-light transition">Home</a>
+      <a href="#rooms" class="mobile-link block py-2 px-3 rounded-lg hover:bg-maroon-light transition">Rooms</a>
+      <a href="#amenities" class="mobile-link block py-2 px-3 rounded-lg hover:bg-maroon-light transition">Amenities</a>
+      <a href="#gallery" class="mobile-link block py-2 px-3 rounded-lg hover:bg-maroon-light transition">Gallery</a>
+      <a href="#contact" class="mobile-link block py-2 px-3 rounded-lg hover:bg-maroon-light transition">Location &amp; Contact</a>
+      <a href="#booking" class="mobile-link block py-2 px-3 rounded-lg bg-gold text-maroon-dark font-semibold text-center mt-2">
+        Book a Room
+      </a>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section id="home" class="relative min-h-[78vh] flex items-center justify-center bg-maroon-dark text-white overflow-hidden">
+    <img
+      src="https://placehold.co/1600x900/3f1011/c89b3c?text=Srinidhi+Comfort+Executive+AC+Rooms"
+      alt="Srinidhi Comfort Executive AC Room"
+      onerror="this.style.display='none'"
+      class="absolute inset-0 w-full h-full object-cover opacity-35"
+    />
+    <div class="hero-overlay absolute inset-0"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
+      <p class="inline-block bg-gold/20 border border-gold/50 text-gold-light text-xs sm:text-sm uppercase tracking-widest px-4 py-1.5 rounded-full mb-5 font-medium">
+        Vijaya Bank Layout • Bilekahalli • Bengaluru
+      </p>
+      <p class="text-lg sm:text-2xl text-gold-light font-sans font-medium mb-2">
+        ಶ್ರೀನಿಧಿ ಕಂಫರ್ಟ್ ಇನ್
+      </p>
+      <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white mb-4 leading-tight">
+        Srinidhi Comfort
+      </h1>
+      <p class="text-xl sm:text-2xl text-gold font-serif mb-6">
+        Executive AC Rooms
+      </p>
+      <p class="text-stone-200 text-base sm:text-lg max-w-2xl mx-auto mb-9 font-light leading-relaxed">
+        A clean, peaceful, and well-maintained stay on Kodichikkanahalli Main Road — conveniently located on the 3rd Floor, above GoPizza.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="tel:9483959693" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gold hover:bg-gold-light text-maroon-dark font-semibold px-8 py-3.5 rounded-full shadow-xl transition transform hover:-translate-y-0.5">
+          <i class="fa-solid fa-phone"></i>
+          <span>Call Now: 9483959693</span>
+        </a>
+        <a
+          href="https://wa.me/919483959693?text=Hello%20Srinidhi%20Comfort%2C%20I%20would%20like%20to%20book%20an%20Executive%20AC%20Room."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-green-600 hover:bg-green-500 text-white font-semibold px-8 py-3.5 rounded-full shadow-xl transition"
+        >
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>WhatsApp Booking</span>
+        </a>
+        <a href="#gallery" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 border border-white/40 text-white font-semibold px-7 py-3.5 rounded-full backdrop-blur-sm transition">
+          <i class="fa-regular fa-images"></i>
+          <span>View Photos</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Quick Highlights Bar -->
+  <section class="relative z-20 -mt-8 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-2xl shadow-xl border border-gold/25 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-stone-200">
+      <div class="flex items-center gap-4 p-5 sm:p-6">
+        <div class="w-12 h-12 rounded-xl bg-maroon/10 text-maroon flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-location-dot text-xl"></i>
+        </div>
+        <div>
+          <h3 class="font-serif font-bold text-maroon text-base">Prime Location</h3>
+          <p class="text-xs text-stone-600">3rd Floor, Above GoPizza</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-4 p-5 sm:p-6">
+        <div class="w-12 h-12 rounded-xl bg-gold/15 text-gold-dark flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-snowflake text-xl"></i>
+        </div>
+        <div>
+          <h3 class="font-serif font-bold text-maroon text-base">AC Executive Rooms</h3>
+          <p class="text-xs text-stone-600">Clean &amp; modern interiors</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-4 p-5 sm:p-6">
+        <div class="w-12 h-12 rounded-xl bg-maroon/10 text-maroon flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-elevator text-xl"></i>
+        </div>
+        <div>
+          <h3 class="font-serif font-bold text-maroon text-base">Elevator Access</h3>
+          <p class="text-xs text-stone-600">Smooth lift to all floors</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-4 p-5 sm:p-6">
+        <div class="w-12 h-12 rounded-xl bg-gold/15 text-gold-dark flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-clock text-xl"></i>
+        </div>
+        <div>
+          <h3 class="font-serif font-bold text-maroon text-base">24/7 Front Desk</h3>
+          <p class="text-xs text-stone-600">Round-the-clock support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Rooms Showcase Section -->
+  <section id="rooms" class="py-20 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-gold-dark text-sm font-semibold uppercase tracking-widest">Accommodation</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-maroon mt-2">Executive AC Rooms</h2>
+        <div class="w-20 h-1 bg-gold mx-auto mt-4 rounded-full"></div>
+        <p class="text-stone-600 mt-4 text-sm sm:text-base">
+          Thoughtfully designed for business travelers, families, and weekend visitors in South Bengaluru.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white rounded-3xl p-6 sm:p-10 shadow-lg border border-gold/25">
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl overflow-hidden shadow-md aspect-[16/10] bg-stone-200">
+            <img
+              src="https://placehold.co/960x600/5c1a1b/fdfaf6?text=Executive+AC+King+Room"
+              alt="Executive AC King Room at Srinidhi Comfort"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+        <div class="lg:col-span-6 space-y-5">
+          <h3 class="text-2xl sm:text-3xl font-bold text-maroon">Spacious Comfort &amp; Warm Finishes</h3>
+          <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+            Each room features crisp white bedding with maroon-and-gold accents, a cushioned leather headboard, marble flooring, warm ambient lighting, and cozy velvet seating chairs.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-stone-700">
+            <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-gold-dark"></i><span>King / Queen Bed &amp; Fresh Linens</span></div>
+            <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-gold-dark"></i><span>Split Air Conditioning</span></div>
+            <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-gold-dark"></i><span>Wall-Mounted Flat-Screen TV</span></div>
+            <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-gold-dark"></i><span>Electric Kettle &amp; Tea/Coffee Set</span></div>
+            <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-gold-dark"></i><span>Wooden Wardrobe &amp; Storage</span></div>
+            <div class="flex items-center gap-2.5"><i class="fa-solid fa-check text-gold-dark"></i><span>Intercom &amp; Attached Bathroom</span></div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <a href="tel:9483959693" class="flex-1 inline-flex items-center justify-center gap-2 bg-maroon hover:bg-maroon-light text-white font-semibold py-3 px-5 rounded-xl shadow transition">
+              <i class="fa-solid fa-phone"></i>
+              <span>Call to Book</span>
+            </a>
+            <a href="#booking" class="flex-1 inline-flex items-center justify-center gap-2 border-2 border-gold text-maroon hover:bg-gold hover:text-maroon-dark font-semibold py-3 px-5 rounded-xl transition">
+              <span>Request Stay</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Amenities Grid -->
+  <section id="amenities" class="py-20 bg-white border-y border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-gold-dark text-sm font-semibold uppercase tracking-widest">Comfort &amp; Convenience</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-maroon mt-2">Hotel Amenities</h2>
+        <div class="w-20 h-1 bg-gold mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-cream rounded-2xl p-6 border border-gold/20 hover:shadow-lg transition group">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-4 group-hover:scale-105 transition">
+            <i class="fa-solid fa-snowflake text-xl"></i>
+          </div>
+          <h3 class="text-lg font-bold text-maroon mb-1">Air Conditioning</h3>
+          <p class="text-sm text-stone-600">Powerful split AC units in every executive room for comfortable Bengaluru weather.</p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-gold/20 hover:shadow-lg transition group">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-4 group-hover:scale-105 transition">
+            <i class="fa-solid fa-wifi text-xl"></i>
+          </div>
+          <h3 class="text-lg font-bold text-maroon mb-1">Free Wi-Fi</h3>
+          <p class="text-sm text-stone-600">Stay connected with high-speed wireless internet access throughout your stay.</p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-gold/20 hover:shadow-lg transition group">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-4 group-hover:scale-105 transition">
+            <i class="fa-solid fa-elevator text-xl"></i>
+          </div>
+          <h3 class="text-lg font-bold text-maroon mb-1">Elevator / Lift Access</h3>
+          <p class="text-sm text-stone-600">Convenient modern elevator providing effortless access to the 3rd floor.</p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-gold/20 hover:shadow-lg transition group">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-4 group-hover:scale-105 transition">
+            <i class="fa-solid fa-tv text-xl"></i>
+          </div>
+          <h3 class="text-lg font-bold text-maroon mb-1">Flat-Screen TV</h3>
+          <p class="text-sm text-stone-600">Wall-mounted LED television in every room for your entertainment and relaxation.</p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-gold/20 hover:shadow-lg transition group">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-4 group-hover:scale-105 transition">
+            <i class="fa-solid fa-mug-hot text-xl"></i>
+          </div>
+          <h3 class="text-lg font-bold text-maroon mb-1">Electric Kettle</h3>
+          <p class="text-sm text-stone-600">In-room electric kettle with cups so you can enjoy hot tea or coffee anytime.</p>
+        </div>
+
+        <div class="bg-cream rounded-2xl p-6 border border-gold/20 hover:shadow-lg transition group">
+          <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-4 group-hover:scale-105 transition">
+            <i class="fa-solid fa-chair text-xl"></i>
+          </div>
+          <h3 class="text-lg font-bold text-maroon mb-1">Seating Area</h3>
+          <p class="text-sm text-stone-600">Comfortable plush red velvet chairs inside the room for relaxing or working.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Photo Gallery Section (Slots 1–9 + Lightbox + Slot-Mapping Uploader) -->
+  <section id="gallery" class="py-20 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-gold-dark text-sm font-semibold uppercase tracking-widest">Take a Look Inside</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-maroon mt-2">Photo Gallery</h2>
+        <div class="w-20 h-1 bg-gold mx-auto mt-4 rounded-full"></div>
+        <p class="text-stone-600 mt-4 text-sm">
+          Arranged from arrival to room interiors. Click any photo to open it full-screen and browse with arrows or keyboard keys.
+        </p>
+
+        <!-- Interactive Slot-Mapping Photo Preview Uploader -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <label for="photo-upload" class="inline-flex items-center gap-2 cursor-pointer bg-maroon hover:bg-maroon-light text-gold-light font-semibold text-sm px-5 py-2.5 rounded-full shadow-md transition">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <span>Upload / Preview Your Own Photos (Slots 1–9)</span>
+          </label>
+          <button type="button" id="reset-gallery-btn" class="inline-flex items-center gap-1.5 bg-white hover:bg-stone-100 text-maroon border border-gold/50 font-semibold text-xs px-4 py-2.5 rounded-full transition">
+            <i class="fa-solid fa-rotate-left"></i>
+            <span>Reset Slots</span>
+          </button>
+          <input type="file" id="photo-upload" accept="image/*" multiple class="hidden" />
+          <p id="upload-status" class="w-full text-xs text-stone-500 mt-1">
+            Select up to 9 photos to map them directly into Slots 1–9 in order (stays privately in your browser).
+          </p>
+        </div>
+      </div>
+
+      <!-- Exact Gallery Order (1 to 9) -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="1" data-title="Front Entrance & Signage" data-caption="Srinidhi Comfort — Executive AC Rooms (3rd Floor)">
+          <img src="https://placehold.co/800x600/5c1a1b/fdfaf6?text=1.+Front+Entrance+%26+Signage" alt="Front Entrance & Signage" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">01 • Front Entrance &amp; Signage</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">Srinidhi Comfort — Executive AC Rooms (3rd Floor)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="2" data-title="Building Exterior (GoPizza Landmark)" data-caption="Above GoPizza, Kodichikkanahalli Main Rd">
+          <img src="https://placehold.co/800x600/7a2527/fdfaf6?text=2.+Above+GoPizza+Exterior" alt="Building Exterior - Above GoPizza" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">02 • Building Exterior (GoPizza Landmark)</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">Above GoPizza, Kodichikkanahalli Main Rd</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="3" data-title="Street View & Plaza" data-caption="Vijaya Bank Layout & Bilekahalli Access">
+          <img src="https://placehold.co/800x600/3f1011/c89b3c?text=3.+Street+View+%26+Plaza" alt="Street View & Plaza" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">03 • Street View &amp; Plaza</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">Vijaya Bank Layout &amp; Bilekahalli Access</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="4" data-title="Reception & Lounge" data-caption="24/7 Front Desk & Guest Seating">
+          <img src="https://placehold.co/800x600/8c6a22/fdfaf6?text=4.+Reception+%26+Lounge" alt="Reception & Lounge" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">04 • Reception &amp; Lounge</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">24/7 Front Desk &amp; Guest Seating</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="5" data-title="Elevator & Lift Access" data-caption="Smooth Lift to the 3rd Floor">
+          <img src="https://placehold.co/800x600/4a4545/ffffff?text=5.+Elevator+%26+Lift+Access" alt="Elevator & Lift Access" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">05 • Elevator &amp; Lift Access</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">Smooth Lift to the 3rd Floor</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="6" data-title="Corridor & Room Doors" data-caption="Clean & Quiet 3rd Floor Hallway">
+          <img src="https://placehold.co/800x600/5c1a1b/e8d5b5?text=6.+Corridor+%26+Room+Doors" alt="Corridor & Room Doors" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">06 • Corridor &amp; Room Doors</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">Clean &amp; Quiet 3rd Floor Hallway</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="7" data-title="Executive AC Room (King Bed & Seating)" data-caption="Plush Bed, Velvet Chairs & Tea Kettle">
+          <img src="https://placehold.co/800x600/c89b3c/3f1011?text=7.+Executive+AC+Room+(Left)" alt="Executive AC Room Left" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">07 • Executive AC Room (King Bed &amp; Seating)</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">Plush Bed, Velvet Chairs &amp; Tea Kettle</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="8" data-title="Executive AC Room (Alternate Angle)" data-caption="Warm Lighting & Marble Flooring">
+          <img src="https://placehold.co/800x600/6b2b25/fdfaf6?text=8.+Executive+AC+Room+(Right)" alt="Executive AC Room Right" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">08 • Executive AC Room (Alternate Angle)</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">Warm Lighting &amp; Marble Flooring</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item group relative rounded-2xl overflow-hidden shadow-md cursor-pointer bg-stone-200 aspect-[4/3]" data-slot="9" data-title="Room Interiors (TV, Split AC & Wardrobe)" data-caption="Split AC, Flat-Screen TV & Storage">
+          <img src="https://placehold.co/800x600/3f1011/fdfaf6?text=9.+TV%2C+Split+AC+%26+Wardrobe" alt="Room Interiors" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent flex items-end p-5">
+            <div class="w-full text-white">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-gold-light">09 • Room Interiors (TV, Split AC &amp; Wardrobe)</span>
+                <i class="fa-solid fa-magnifying-glass-plus text-gold-light text-sm"></i>
+              </div>
+              <p class="font-medium text-sm mt-0.5">Split AC, Flat-Screen TV &amp; Storage</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 & 7. Location, Map & WhatsApp Booking Inquiry Form -->
+  <section id="contact" class="py-20 bg-white border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+        <!-- Left: Location & Contact Details -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-gold-dark text-sm font-semibold uppercase tracking-widest">Find Us</span>
+            <h2 class="text-3xl sm:text-4xl font-bold text-maroon mt-2">Location &amp; Contact</h2>
+            <div class="w-16 h-1 bg-gold mt-3 rounded-full"></div>
+          </div>
+
+          <div class="bg-cream rounded-2xl p-6 border border-gold/25 space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-maroon text-gold-light flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-maroon text-base mb-1">Hotel Address</h3>
+                <p class="text-sm text-stone-700 leading-relaxed">
+                  <strong>3rd Floor, Above GoPizza</strong><br />
+                  Kodichikkanahalli Main Rd, Gangaparameshwari Nagar,<br />
+                  Kodichikknahalli, Vijaya Bank Layout, Bilekahalli,<br />
+                  Bengaluru, Karnataka 560076
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-maroon text-gold-light flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-maroon text-base mb-1">Phone &amp; WhatsApp</h3>
+                <a href="tel:9483959693" class="text-lg font-semibold text-gold-dark hover:text-maroon transition">
+                  +91 94839 59693
+                </a>
+                <p class="text-xs text-stone-500 mt-0.5">Available 24/7 for bookings &amp; inquiries</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-lg bg-maroon text-gold-light flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-maroon text-base mb-1">Landmark &amp; GSTIN</h3>
+                <p class="text-sm text-stone-700">Landmark: Above GoPizza, Kodichikkanahalli Main Rd</p>
+                <p class="text-xs text-stone-600 mt-1">GSTIN: <span class="font-semibold">29CACPN8628M124</span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-gold/25 shadow-sm h-56">
+            <iframe
+              title="Srinidhi Comfort Location Map"
+              src="https://www.google.com/maps?q=Kodichikkanahalli+Main+Rd,+Vijaya+Bank+Layout,+Bilekahalli,+Bengaluru+560076&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Kodichikkanahalli+Main+Rd+Vijaya+Bank+Layout+Bilekahalli+Bengaluru+560076"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2.5 bg-maroon hover:bg-maroon-light text-white font-semibold py-3.5 px-6 rounded-xl shadow-md transition"
+          >
+            <i class="fa-solid fa-map-location-dot text-gold-light"></i>
+            <span>Open in Google Maps</span>
+          </a>
+        </div>
+
+        <!-- Right: Booking Inquiry Form -->
+        <div id="booking" class="lg:col-span-7 scroll-mt-24">
+          <div class="bg-cream rounded-3xl p-7 sm:p-10 border border-gold/30 shadow-lg">
+            <h3 class="text-2xl sm:text-3xl font-bold text-maroon mb-2">Book Your Stay</h3>
+            <p class="text-sm text-stone-600 mb-6">
+              Fill in your details below to send a pre-filled booking inquiry straight to our WhatsApp.
+            </p>
+
+            <form id="booking-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="guestName" class="block text-xs font-semibold text-maroon uppercase tracking-wider mb-1.5">Your Name *</label>
+                  <input type="text" id="guestName" required placeholder="Enter your full name"
+                         class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:outline-none focus:ring-2 focus:ring-gold focus:border-gold text-sm" />
+                </div>
+                <div>
+                  <label for="guestPhone" class="block text-xs font-semibold text-maroon uppercase tracking-wider mb-1.5">Phone Number *</label>
+                  <input type="tel" id="guestPhone" required placeholder="e.g. 9876543210"
+                         class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:outline-none focus:ring-2 focus:ring-gold focus:border-gold text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label for="checkIn" class="block text-xs font-semibold text-maroon uppercase tracking-wider mb-1.5">Check-in Date *</label>
+                  <input type="date" id="checkIn" required
+                         class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:outline-none focus:ring-2 focus:ring-gold focus:border-gold text-sm" />
+                </div>
+                <div>
+                  <label for="checkOut" class="block text-xs font-semibold text-maroon uppercase tracking-wider mb-1.5">Check-out Date *</label>
+                  <input type="date" id="checkOut" required
+                         class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:outline-none focus:ring-2 focus:ring-gold focus:border-gold text-sm" />
+                </div>
+                <div>
+                  <label for="guests" class="block text-xs font-semibold text-maroon uppercase tracking-wider mb-1.5">Guests</label>
+                  <select id="guests"
+                          class="w-full px-4 py-3 rounded-xl border border-stone-300 bg-white focus:outline-none focus:ring-2 focus:ring-gold focus:border-gold text-sm">
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-light text-maroon-dark font-bold py-3.5 px-6 rounded-xl shadow-md transition">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Send Booking Request via WhatsApp</span>
+              </button>
+            </form>
+
+            <!-- Confirmation Message Box -->
+            <div id="booking-confirmation" class="hidden mt-6 p-5 rounded-2xl bg-green-50 border border-green-300 text-green-900">
+              <div class="flex items-start gap-3">
+                <i class="fa-solid fa-circle-check text-green-600 text-xl mt-0.5"></i>
+                <div>
+                  <h4 class="font-sans font-bold text-base mb-1">WhatsApp Booking Ready!</h4>
+                  <p class="text-sm leading-relaxed">
+                    Thank you, <span id="confirm-name" class="font-semibold"></span>. We opened WhatsApp with your stay details for <strong>Srinidhi Comfort</strong>. For immediate help, call
+                    <a href="tel:9483959693" class="font-bold underline text-maroon">9483959693</a>.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Footer -->
+  <footer class="bg-maroon-dark text-stone-300 pt-14 pb-24 md:pb-10 border-t-4 border-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <p class="text-xs text-gold-light font-medium">ಶ್ರೀನಿಧಿ ಕಂಫರ್ಟ್ ಇನ್</p>
+          <h3 class="text-2xl font-bold text-white mt-0.5">Srinidhi Comfort</h3>
+          <p class="text-sm text-stone-400 mt-3 leading-relaxed">
+            Executive AC Rooms offering comfort, cleanliness, and easy access in Vijaya Bank Layout, Bilekahalli, Bengaluru.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-sans font-semibold text-sm uppercase tracking-wider mb-3">Address</h4>
+          <p class="text-sm text-stone-400 leading-relaxed">
+            3rd Floor, Above GoPizza, Kodichikkanahalli Main Rd,<br />
+            Gangaparameshwari Nagar, Kodichikknahalli,<br />
+            Vijaya Bank Layout, Bilekahalli,<br />
+            Bengaluru, Karnataka 560076
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-sans font-semibold text-sm uppercase tracking-wider mb-3">Contact &amp; Info</h4>
+          <p class="text-sm mb-2">
+            Phone: <a href="tel:9483959693" class="text-gold-light hover:underline font-semibold">9483959693</a>
+          </p>
+          <p class="text-sm text-stone-400">
+            GSTIN: <span class="text-stone-200 font-medium">29CACPN8628M124</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-stone-400">
+        &copy; <span id="year"></span> Srinidhi Comfort. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call & WhatsApp Actions (Mobile Only) -->
+  <div class="md:hidden fixed bottom-5 right-5 z-40 flex items-center gap-2.5">
+    <a
+      href="https://wa.me/919483959693?text=Hello%20Srinidhi%20Comfort%2C%20I%20would%20like%20to%20inquire%20about%20Executive%20AC%20Rooms."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp Srinidhi Comfort"
+      class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-green-600 text-white shadow-2xl border-2 border-white"
+    >
+      <i class="fa-brands fa-whatsapp text-xl"></i>
+    </a>
+    <a
+      href="tel:9483959693"
+      aria-label="Call Srinidhi Comfort"
+      class="inline-flex items-center gap-2 bg-gold text-maroon-dark font-bold px-5 py-3.5 rounded-full shadow-2xl border-2 border-maroon"
+    >
+      <i class="fa-solid fa-phone"></i>
+      <span>Call Now</span>
+    </a>
+  </div>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+    <button id="lightbox-close" aria-label="Close Lightbox"
+            class="absolute top-4 right-5 text-white hover:text-gold-light text-4xl leading-none p-2 focus:outline-none z-10">
+      &times;
+    </button>
+
+    <button id="lightbox-prev" aria-label="Previous Image"
+            class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-gold hover:text-maroon-dark text-white w-11 h-11 sm:w-12 sm:h-12 rounded-full flex items-center justify-center text-xl transition focus:outline-none z-10">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <div class="flex flex-col items-center justify-center max-w-5xl w-full px-12 sm:px-16">
+      <img id="lightbox-img" src="" alt="Full screen preview" />
+      <p id="lightbox-caption" class="text-gold-light mt-4 text-sm sm:text-base font-medium text-center"></p>
+      <p id="lightbox-counter" class="text-stone-400 text-xs mt-1"></p>
+    </div>
+
+    <button id="lightbox-next" aria-label="Next Image"
+            class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-gold hover:text-maroon-dark text-white w-11 h-11 sm:w-12 sm:h-12 rounded-full flex items-center justify-center text-xl transition focus:outline-none z-10">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <script>
+    // Current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Lightbox Gallery
+    const galleryGrid = document.getElementById('gallery-grid');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxCounter = document.getElementById('lightbox-counter');
+    const btnClose = document.getElementById('lightbox-close');
+    const btnPrev = document.getElementById('lightbox-prev');
+    const btnNext = document.getElementById('lightbox-next');
+
+    let currentIndex = 0;
+
+    function getGalleryItems() {
+      return Array.from(galleryGrid.querySelectorAll('.gallery-item'));
+    }
+
+    function showSlide(index) {
+      const items = getGalleryItems();
+      if (!items.length) return;
+      currentIndex = (index + items.length) % items.length;
+      const item = items[currentIndex];
+      const img = item.querySelector('img');
+      if (!img) return;
+
+      const slot = item.getAttribute('data-slot') || (currentIndex + 1);
+      const title = item.getAttribute('data-title') || '';
+      const caption = item.getAttribute('data-caption') || img.alt || '';
+
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = `${title} — ${caption}`;
+      lightboxCaption.textContent = title ? `${title} — ${caption}` : caption;
+      lightboxCounter.textContent = `Photo ${slot} of ${items.length}`;
+    }
+
+    function openLightboxAt(index) {
+      showSlide(index);
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    galleryGrid.addEventListener('click', (e) => {
+      const card = e.target.closest('.gallery-item');
+      if (!card) return;
+      const idx = getGalleryItems().indexOf(card);
+      if (idx !== -1) openLightboxAt(idx);
+    });
+
+    btnClose.addEventListener('click', (e) => { e.stopPropagation(); closeLightbox(); });
+    btnPrev.addEventListener('click', (e) => { e.stopPropagation(); showSlide(currentIndex - 1); });
+    btnNext.addEventListener('click', (e) => { e.stopPropagation(); showSlide(currentIndex + 1); });
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') showSlide(currentIndex - 1);
+      if (e.key === 'ArrowRight') showSlide(currentIndex + 1);
+    });
+
+    // Slot-Mapping Photo Uploader (Slots 1–9)
+    const photoUpload = document.getElementById('photo-upload');
+    const resetGalleryBtn = document.getElementById('reset-gallery-btn');
+    const uploadStatus = document.getElementById('upload-status');
+
+    const defaultSources = getGalleryItems().map(item => {
+      const img = item.querySelector('img');
+      return img ? img.src : '';
+    });
+
+    photoUpload.addEventListener('change', (e) => {
+      const files = Array.from(e.target.files || []).filter(file => file.type.startsWith('image/'));
+      if (!files.length) return;
+
+      const items = getGalleryItems();
+      const mappedCount = Math.min(files.length, items.length);
+
+      files.slice(0, items.length).forEach((file, idx) => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = items[idx].querySelector('img');
+          if (img && ev.target && ev.target.result) {
+            img.src = ev.target.result;
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+
+      uploadStatus.textContent = `Mapped ${mappedCount} photo(s) into Slots 1–${mappedCount} in exact gallery order. Click any card to zoom!`;
+      photoUpload.value = '';
+    });
+
+    resetGalleryBtn.addEventListener('click', () => {
+      getGalleryItems().forEach((card, idx) => {
+        const img = card.querySelector('img');
+        if (img && defaultSources[idx]) img.src = defaultSources[idx];
+      });
+      uploadStatus.textContent = 'Reset all 9 gallery slots back to their default labels.';
+    });
+
+    // WhatsApp Booking Form Handler
+    const bookingForm = document.getElementById('booking-form');
+    const confirmationBox = document.getElementById('booking-confirmation');
+    const confirmName = document.getElementById('confirm-name');
+
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const guestName = document.getElementById('guestName').value.trim() || 'Guest';
+      const guestPhone = document.getElementById('guestPhone').value.trim();
+      const checkIn = document.getElementById('checkIn').value;
+      const checkOut = document.getElementById('checkOut').value;
+      const guests = document.getElementById('guests').value;
+
+      const message = [
+        'Hello Srinidhi Comfort, I would like to request an Executive AC Room:',
+        `Name: ${guestName}`,
+        `Phone: ${guestPhone}`,
+        `Check-in: ${checkIn}`,
+        `Check-out: ${checkOut}`,
+        `Guests: ${guests}`
+      ].join('\n');
+
+      const waUrl = `https://wa.me/919483959693?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+
+      confirmName.textContent = guestName;
+      confirmationBox.classList.remove('hidden');
+      confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      bookingForm.reset();
+    });
+  </script>
+</body>
+</html>
