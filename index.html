@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Srinidhi Comfort Inn in Bilekahalli, Bengaluru. Contact us for room enquiries and bookings.">
+  <title>Srinidhi Comfort Inn | Bengaluru</title>
+  <style>
+    :root { --navy:#142b3b; --gold:#d8ad62; --cream:#f7f4ee; --ink:#26343d; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
+    header { background:var(--navy); color:#fff; padding:18px 7%; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    .brand { font-size:1.25rem; font-weight:700; letter-spacing:.06em; }
+    nav a { color:#fff; text-decoration:none; margin-left:20px; font-size:.95rem; }
+    .hero { min-height:420px; display:grid; place-items:center; text-align:center; padding:70px 7%; color:white; background:linear-gradient(135deg,rgba(20,43,59,.96),rgba(20,43,59,.78)), radial-gradient(circle at 80% 20%,#b88a4d,transparent 35%); }
+    .hero-inner { max-width:780px; }
+    .eyebrow { color:#f0cb8d; text-transform:uppercase; letter-spacing:.18em; font-size:.8rem; font-weight:bold; }
+    h1 { font-size:clamp(2.2rem,6vw,4rem); line-height:1.12; margin:14px 0; }
+    .hero p { font-size:1.12rem; max-width:620px; margin:0 auto 28px; color:#edf1f3; }
+    .btn { display:inline-block; background:var(--gold); color:#182a35; padding:13px 22px; border-radius:5px; text-decoration:none; font-weight:bold; margin:5px; }
+    .btn.outline { background:transparent; color:#fff; border:1px solid #fff; }
+    section { padding:58px 7%; }
+    .section-title { text-align:center; margin:0 0 12px; color:var(--navy); font-size:2rem; }
+    .intro { max-width:760px; margin:0 auto; text-align:center; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:30px; }
+    .card { background:var(--cream); padding:24px; border-radius:9px; text-align:center; }
+    .card h3 { color:var(--navy); margin:8px 0; }
+    .symbol { font-size:1.8rem; }
+    .timings { background:var(--cream); }
+    .time-row { display:flex; justify-content:center; gap:18px; flex-wrap:wrap; margin-top:25px; }
+    .time-box { background:white; border-radius:8px; padding:20px 30px; min-width:220px; text-align:center; box-shadow:0 3px 14px #142b3b10; }
+    .time-box strong { display:block; color:var(--navy); font-size:1.15rem; }
+    .contact { background:var(--navy); color:#fff; }
+    .contact .section-title { color:#fff; }
+    .contact-grid { max-width:850px; margin:28px auto 0; display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+    .contact-item { background:#ffffff12; border:1px solid #ffffff25; padding:20px; border-radius:8px; }
+    .contact-item a { color:#f0cb8d; overflow-wrap:anywhere; }
+    footer { text-align:center; padding:18px; background:#0d202c; color:#d9e0e4; font-size:.9rem; }
+    @media(max-width:600px) { header { justify-content:center; text-align:center; } nav a { margin:0 8px; } section { padding:45px 6%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">SRINIDHI COMFORT INN</div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#timings">Timings</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">Welcome to Bengaluru</div>
+        <h1>Comfortable Stay.<br>Warm Hospitality.</h1>
+        <p>Make yourself at home at Srinidhi Comfort Inn, conveniently located in Bilekahalli, Bengaluru.</p>
+        <a class="btn" href="https://wa.me/919483959693?text=Hello%20Srinidhi%20Comfort%20Inn%2C%20I%20would%20like%20to%20enquire%20about%20a%20room.">Enquire on WhatsApp</a>
+        <a class="btn outline" href="tel:+919483959693">Call Reception</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="intro">
+        <h2 class="section-title">Your Stay at Srinidhi Comfort Inn</h2>
+        <p>Thank you for considering Srinidhi Comfort Inn. For room availability, rates and reservations, please contact our reception team. We look forward to welcoming you.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><div class="symbol">🛏️</div><h3>Comfortable Rooms</h3><p>A welcoming place to relax during your Bengaluru visit.</p></div>
+        <div class="card"><div class="symbol">📍</div><h3>Convenient Location</h3><p>Located in Vijaya Bank Layout, Bilekahalli, Bengaluru.</p></div>
+        <div class="card"><div class="symbol">☎️</div><h3>Reception Support</h3><p>Call us for booking enquiries and assistance.</p></div>
+      </div>
+    </section>
+
+    <section id="timings" class="timings">
+      <h2 class="section-title">Check-in &amp; Check-out</h2>
+      <div class="time-row">
+        <div class="time-box"><strong>Check-in</strong>12:00 PM</div>
+        <div class="time-box"><strong>Check-out</strong>11:00 AM</div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="section-title">Contact &amp; Location</h2>
+      <div class="contact-grid">
+        <div class="contact-item"><strong>Reception</strong><br><a href="tel:+919483959693">9483959693</a></div>
+        <div class="contact-item"><strong>Address</strong><br>3rd Floor, Kodichikkanahalli Main Road, above Go Pizza, Gangaparameshwari Nagar, Kodichikkanahalli, Vijaya Bank Layout, Bilekahalli, Bengaluru, Karnataka 560076.</div>
+        <div class="contact-item"><strong>Find Us</strong><br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=3rd%20Floor%2C%20Kodichikkanahalli%20Main%20Road%2C%20above%20Go%20Pizza%2C%20Vijaya%20Bank%20Layout%2C%20Bilekahalli%2C%20Bengaluru%20560076">Open Google Maps</a></div>
+        <div class="contact-item"><strong>WhatsApp Enquiries</strong><br><a target="_blank" rel="noopener" href="https://wa.me/919483959693?text=Hello%20Srinidhi%20Comfort%20Inn%2C%20I%20would%20like%20to%20enquire%20about%20a%20room.">Chat with our reception</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Srinidhi Comfort Inn. All rights reserved.</footer>
+</body>
+</html>
